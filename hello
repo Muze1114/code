@@ -1,0 +1,8 @@
+#!/usr/bin/env python
+
+print("hello, World!") # printing hello
+
+"""
+This is a string
+and it takes multiple line
+"""
