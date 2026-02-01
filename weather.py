@@ -1,9 +1,9 @@
 #!/PyLearning/Pluralsight/py_sysadmin/venv/experiment/bin/python
 #####!/usr/bin/env python
 
-import os
+import os # to get environment variable
 import requests
-import sys
+import sys # to get clean exit
 
 from argparse import ArgumentParser
 
@@ -11,7 +11,7 @@ parser = ArgumentParser(description='Get the current weather information for you
 parser.add_argument('zip', help='zip/postal code to get weather for')
 parser.add_argument('--country', default='es', help='country zip/postal beongs to, default is "es"')
 
-args = parser.parse_args()
+args = parser.parse_args() # to get the argument
 
 api_key = os.getenv("OWM_API")
 
