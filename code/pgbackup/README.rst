@@ -6,11 +6,11 @@ CLI for backup remote PostgresSQL database either locally or to S3.
 Preparing the Development
 -------------------------
 
-1. Ensure ''pip'' and ''pipenv'' are installed.
-2. Clone repository: ''git clone git@github.com/:example/pgbackup''
-3. ''cd '' into the repository
-4. Fetch development dependencies ''make install''
-5. Activate virtualenv: ''pipenv shell''
+1. Ensure ``pip`` and ``pipenv`` are installed.
+2. Clone repository: ``git clone git@github.com/:example/pgbackup``
+3. ``cd`` into the repository
+4. Fetch development dependencies ``make install``
+5. Activate virtualenv: ``pipenv shell``
 
 Usage:
 -----
@@ -32,7 +32,7 @@ Local Example w/local path:
 Running Tests:
 --------------
 
-Run tests locally using ''make'' if virtualenv is active
+Run tests locally using ``make`` if virtualenv is active
 
 ::
 
@@ -43,3 +43,4 @@ If virtualenv isn't active then use:
 ::
 
     $pipenv run make 
+    # this would create the virtual env and run the command make in that venv
