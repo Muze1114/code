@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "5614671af11931fe50f08a4accd1fe57d29b9110ba874c48b1b80b8107ee7cf7"
+            "sha256": "eefbe2b2391e6ce26e35d1c27512f3f699de8429c576ace2fff182c11b62c815"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -58,6 +58,15 @@
             "index": "pypi",
             "markers": "python_version >= '3.8'",
             "version": "==8.3.5"
+        },
+        "pytest-mock": {
+            "hashes": [
+                "sha256:159e9edac4c451ce77a5cdb9fc5d1100708d2dd4ba3c3df572f14097351af80e",
+                "sha256:178aefcd11307d874b4cd3100344e7e2d888d9791a6a1d9bfe90fbc1b74fd1d0"
+            ],
+            "index": "pypi",
+            "markers": "python_version >= '3.8'",
+            "version": "==3.14.1"
         },
         "tomli": {
             "hashes": [
